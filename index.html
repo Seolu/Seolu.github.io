@@ -3,122 +3,67 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="조설우 포트폴리오 · 현대자동차 서비스엔지니어 지원">
 <title>조설우 포트폴리오</title>
+<meta name="description" content="조설우 · 현대자동차 서비스엔지니어 지원 포트폴리오. 측정으로 고장 원인을 좁히는 전력전자 · 전동화 경험.">
+<meta name="theme-color" content="#1C1F24">
+<meta property="og:title" content="조설우 포트폴리오">
+<meta property="og:description" content="고장의 원인을 측정 데이터로 좁히는 전동화 진단 엔지니어">
+<meta property="og:image" content="https://seolu.github.io/img/profile.jpg">
 <link rel="stylesheet" href="portfolio.css">
-<style>
-@media screen{
-  .topbar{position:sticky;top:0;margin:-10mm 0 10mm;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;background:#1C1F24;color:#fff;font-family:"Pretendard",sans-serif;font-size:14px}
-  .topbar a{color:#1C1F24;background:#F2C077;padding:6px 12px;text-decoration:none;font-weight:600;white-space:nowrap}
-  .wrap{overflow:hidden}
-}
-@media print{.topbar{display:none}}
-</style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<div class="topbar"><span>조설우 · Portfolio</span><a href="portfolio.pdf" download>PDF 다운로드</a></div>
-<div class="wrap">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<nav class="nav" id="top">
+  <div class="nav-in">
+    <a class="brand" href="#top">조설우</a>
+    <div class="menu">
+      <a href="#strengths">역량</a><a href="#projects">프로젝트</a><a href="#skills">기술</a><a href="#experience">경험</a><a href="#education">학력 · 자격</a><a href="#contact">연락</a>
+    </div>
+    <a class="pdf" href="portfolio.pdf" download>PDF</a>
+  </div>
+</nav>
 
-<!-- 01 COVER -->
-<section class="page" style="padding:22mm 20mm">
-  <div class="sec-k">Portfolio · 2027</div>
-  <div style="margin-top:auto">
-    <div style="width:16mm;height:2.2mm;background:var(--ink)"></div>
-    <div class="sec-k" style="margin-top:6mm">현대자동차 서비스엔지니어 · High-Tech Talent Track</div>
-    <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:8mm">
-      <div>
-        <div style="font-size:40pt;font-weight:700;letter-spacing:-.03em;margin-top:4mm">조설우</div>
-        <div style="font-size:17pt;font-weight:500;line-height:1.45;margin-top:4mm;letter-spacing:-.01em">고장의 원인을 측정 데이터로 좁히는<br>전동화 진단 엔지니어</div>
-      </div>
-      <img src="img/profile.jpg" alt="조설우 사진" style="width:34mm;height:42.5mm;object-fit:cover;border:1px solid var(--line);flex:none">
-    </div>
-    <div class="grid3" style="margin-top:12mm">
-      <div class="card"><div class="k">01</div><div style="font-weight:700;font-size:10pt">측정 기반 원인 분석</div><div class="note" style="margin-top:1.4mm;color:var(--ink2)">오실로스코프 · LISN · 열화상으로 고장 원인 추적</div></div>
-      <div class="card"><div class="k">02</div><div style="font-weight:700;font-size:10pt">전동화 시스템 이해</div><div class="note" style="margin-top:1.4mm;color:var(--ink2)">인버터 · PMSM 제어 · 친환경차 파워트레인</div></div>
-      <div class="card"><div class="k">03</div><div style="font-weight:700;font-size:10pt">설명하고 전파하는 힘</div><div class="note" style="margin-top:1.4mm;color:var(--ink2)">팀장 경험 · 1:1 보충 지도</div></div>
-    </div>
+<main id="main">
+<header class="hero wrap">
+  <div class="hero-txt">
+    <div class="sec-k">현대자동차 서비스엔지니어 · High-Tech Talent Track</div>
+    <div class="name">조설우</div>
+    <p class="tagline">고장의 원인을 측정 데이터로 좁히는<br>전동화 진단 엔지니어</p>
+    <table class="tb kv">
+      <tr><td class="h">학교</td><td>전북대학교 IT응용시스템공학과 · 부전공 IAB융합전공<br>2027.02 졸업예정</td></tr>
+      <tr><td class="h">학점</td><td>3.83 / 4.5 · 전공 3.85 / 4.5</td></tr>
+      <tr><td class="h">연구 경험</td><td>전력변환연구실 학부연구생 · Ansys Simulation Challenge 2025</td></tr>
+      <tr><td class="h">자격 · 어학</td><td>전기기사 필기 합격 · TOEIC Speaking IH · 2종보통 운전면허</td></tr>
+    </table>
   </div>
-  <div style="margin-top:auto;border-top:1px solid var(--line);padding-top:5mm;display:flex;justify-content:space-between;font-size:8.6pt;line-height:1.6">
-    <div>전북대학교 IT응용시스템공학과<br>부전공 IAB융합전공 · 2027.02 졸업예정</div>
-    <div style="text-align:right" class="mono">whtjfdn1234@naver.com<br>github.com/Seolu</div>
+  <img class="hero-photo" src="img/profile.jpg" alt="조설우 사진">
+</header>
+
+<section class="sec wrap" id="strengths">
+  <h2 class="st"><span class="sec-k">01</span>핵심 역량</h2>
+  <p class="t about">전기공학을 바탕으로 전력전자 회로와 전동화 시스템을 공부했습니다. 학부연구생으로 플라이백 컨버터를 직접 제작하며 소자 파손을 겪었고, 부품을 바꾸기 전에 설계값과 측정값으로 원인을 좁히는 습관을 얻었습니다. 이후 현대 NGV 전동화 스쿨에서 인버터와 모터 제어를 실습하며 전기차 구동계까지 시야를 넓혔습니다. 눈에 보이지 않는 고전압 시스템의 문제를 수치로 설명하고, 전공이나 팀이 달라도 같은 내용을 정확히 이해하도록 소통해, 오해로 인한 작업 지연과 품질 · 안전 문제를 막는 서비스엔지니어가 되고 싶습니다.</p>
+  <div class="cards">
+    <a class="card lift" href="#p1a"><div class="k">01</div><div class="ct">측정 기반 원인 분석</div><div class="note">오실로스코프 · LISN · 열화상으로 고장 원인 추적</div></a>
+    <a class="card lift" href="#p2a"><div class="k">02</div><div class="ct">전동화 시스템 이해</div><div class="note">인버터 · PMSM 제어 · 친환경차 파워트레인</div></a>
+    <a class="card lift" href="#experience"><div class="k">03</div><div class="ct">설명하고 전파하는 힘</div><div class="note">팀장 경험 · 1:1 보충 지도</div></a>
   </div>
+  <h3>직무 업무와 관련 경험</h3>
+  <div class="scroll"><table class="tb" style="margin-top:1.5mm">
+    <tr><th style="width:30%">JD 업무</th><th>관련 경험</th><th style="width:16%">보기</th></tr>
+    <tr><td class="h">차량 진단 · 고장 데이터 분석</td><td>플라이백 MOSFET 파손 원인 추적, LISN CM 노이즈 실측</td><td><a class="jump" href="#p1a">P1 →</a></td></tr>
+    <tr><td class="h">난해 · 고난도 정비 솔루션</td><td>권선 구조 변경으로 노이즈 저감, 센서 모듈 전원 문제 해결</td><td><a class="jump" href="#p1b">P1 · P3 →</a></td></tr>
+    <tr><td class="h">신차 · 신기술 대응</td><td>PWM 인버터 · PMSM 벡터제어 실습, EV · HEV · 수소차 모델링</td><td><a class="jump" href="#p2a">P2 →</a></td></tr>
+    <tr><td class="h">기술 교육 · 협력사 지원</td><td>캡스톤 팀장, 학원 보조강사 1:1 보충 지도</td><td><a class="jump" href="#p4">P4 · 경험 →</a></td></tr>
+    <tr><td class="h">품질 이슈 분석 · 피드백</td><td>시뮬레이션과 실측을 비교한 원인 분석</td><td><a class="jump" href="#p1a">P1 →</a></td></tr>
+  </table></div>
 </section>
 
-<!-- 02 ABOUT -->
-<section class="page">
-  <header class="rhead"><div class="rno">01 <b>ABOUT</b></div><div class="rmeta">조설우 · Portfolio</div></header>
-  <h1>About Me</h1>
-  <p class="t" style="margin-top:3mm;max-width:170mm">전기공학을 바탕으로 전력전자 회로와 전동화 시스템을 공부했습니다. 학부연구생으로 플라이백 컨버터를 직접 제작하며 소자 파손을 겪었고, 부품을 바꾸기 전에 설계값과 측정값으로 원인을 좁히는 습관을 얻었습니다. 이후 현대 NGV 전동화 스쿨에서 인버터와 모터 제어를 실습하며 전기차 구동계까지 시야를 넓혔습니다. 눈에 보이지 않는 고전압 시스템의 문제를 수치로 설명하고, 전공이나 팀이 달라도 같은 내용을 정확히 이해하도록 소통해, 오해로 인한 작업 지연과 품질 · 안전 문제를 막는 서비스엔지니어가 되고 싶습니다.</p>
-
-  <div class="grid2" style="margin-top:6mm">
-    <div>
-      <div class="sec-k">Education</div>
-      <table class="tb" style="margin-top:1.5mm">
-        <tr><td class="h">2021.03 – 2027.02</td><td>전북대학교 IT응용시스템공학과 (졸업예정)<br>부전공 IAB융합전공<br>학점 3.83 / 4.5 · 전공 3.85 / 4.5</td></tr>
-      </table>
-    </div>
-    <div>
-      <div class="sec-k">Certificates · Language</div>
-      <table class="tb" style="margin-top:1.5mm">
-        <tr><td class="h">2026.06</td><td>TOEIC Speaking 150점 (IH)</td></tr>
-        <tr><td class="h">2024.11</td><td>2종보통 운전면허</td></tr>
-        <tr><td class="h">2024.05</td><td>전기기사 필기 합격</td></tr>
-      </table>
-    </div>
-  </div>
-
-  <div class="sec-k" style="margin-top:7mm">직무 업무와 관련 경험</div>
-  <table class="tb" style="margin-top:1.5mm">
-    <tr><th style="width:30%">JD 업무</th><th>관련 경험</th><th style="width:16%">페이지</th></tr>
-    <tr><td class="h">차량 진단 · 고장 데이터 분석</td><td>플라이백 MOSFET 파손 원인 추적, LISN CM 노이즈 실측</td><td class="mono">04 – 05</td></tr>
-    <tr><td class="h">난해 · 고난도 정비 솔루션</td><td>권선 구조 변경으로 노이즈 저감, 센서 모듈 전원 문제 해결</td><td class="mono">05 · 08</td></tr>
-    <tr><td class="h">신차 · 신기술 대응</td><td>PWM 인버터 · PMSM 벡터제어 실습, EV · HEV · 수소차 모델링</td><td class="mono">06 – 07</td></tr>
-    <tr><td class="h">기술 교육 · 협력사 지원</td><td>캡스톤 팀장, 학원 보조강사 1:1 보충 지도</td><td class="mono">09 – 10</td></tr>
-    <tr><td class="h">품질 이슈 분석 · 피드백</td><td>시뮬레이션과 실측을 비교한 원인 분석</td><td class="mono">04 – 05</td></tr>
-  </table>
-
-  <div class="sec-k" style="margin-top:7mm">Contents</div>
-  <table class="tb" style="margin-top:1.5mm">
-    <tr><td class="mono" style="width:12mm">03</td><td>Technical Skills</td><td></td></tr>
-    <tr><td class="mono">04</td><td><b>P1</b> 플라이백 컨버터 · Case A 소자 파손 원인 추적</td><td class="note">Ansys Simulation Challenge 2025</td></tr>
-    <tr><td class="mono">05</td><td><b>P1</b> 플라이백 컨버터 · Case B CM 노이즈 구조적 저감</td><td class="note">Ansys Simulation Challenge 2025</td></tr>
-    <tr><td class="mono">06</td><td><b>P2</b> 인버터 · PMSM 구동 제어 실습</td><td class="note">현대 NGV 전동화 스쿨</td></tr>
-    <tr><td class="mono">07</td><td><b>P2</b> 친환경차 파워트레인 모델링</td><td class="note">MATLAB · Simulink 교육</td></tr>
-    <tr><td class="mono">08</td><td><b>P3</b> 차세대 장독대 · 다중 센서 발효 · 부패 감지</td><td class="note">캡스톤디자인 2</td></tr>
-    <tr><td class="mono">09</td><td><b>P4</b> GuardTalk · 엣지 AI 학대 감지 디바이스</td><td class="note">캡스톤디자인 1 · 팀장</td></tr>
-    <tr><td class="mono">10</td><td>Experience · 기타 프로젝트</td><td></td></tr>
-    <tr><td class="mono">11</td><td>Contact</td><td></td></tr>
-  </table>
-  <div class="foot" style="margin-top:auto"><span>조설우 · Portfolio</span><span>02 / 11</span></div>
-</section>
-
-<!-- 03 SKILLS -->
-<section class="page">
-  <header class="rhead"><div class="rno">02 <b>TECHNICAL SKILLS</b></div><div class="rmeta">조설우 · Portfolio</div></header>
-  <h1>Technical Skills</h1>
-  <p class="lead">실제 프로젝트에서 사용한 도구만 적었습니다. 오른쪽 열은 그 도구를 사용한 페이지입니다.</p>
-  <table class="tb" style="margin-top:5mm">
-    <tr><th style="width:24%">분야</th><th>도구 · 역량</th><th style="width:30%">사용한 곳</th></tr>
-    <tr><td class="h">측정 · 실험</td><td>오실로스코프, LISN, 열화상 카메라, 함수발생기, DC 전원공급기, 납땜 · 변압기 권선</td><td>P1 플라이백, P2 NGV 실습</td></tr>
-    <tr><td class="h">전력전자 해석</td><td>Ansys PEmag, Ansys Maxwell 3D, Ansys Twin Builder, PSIM</td><td>P1 플라이백</td></tr>
-    <tr><td class="h">제어 · 차량 모델링</td><td>MATLAB · Simulink · Simscape, PMSM 벡터제어, 속도제어기(PI · IP · PI-IP)</td><td>P2 NGV 실습, 파워트레인 교육</td></tr>
-    <tr><td class="h">임베디드 · 회로</td><td>Raspberry Pi 5, ESP32, Arduino, 가스 · 바이오 센서 회로, 전원 설계</td><td>P3 장독대, P4 GuardTalk</td></tr>
-    <tr><td class="h">소프트웨어</td><td>Python, C++, ONNX Runtime, Firebase, AWS Lambda · API Gateway · DynamoDB · S3</td><td>P4 GuardTalk, MoodMate</td></tr>
-    <tr><td class="h">문서 · 데이터</td><td>MS Office (Word · Excel · PowerPoint), Excel로 학습 데이터 누적 관리</td><td>학원 보조강사</td></tr>
-  </table>
-
-  <div class="sec-k" style="margin-top:8mm">관련 학습 · 교육</div>
-  <table class="tb" style="margin-top:1.5mm">
-    <tr><td class="h">2026.04.20 – 22</td><td>현대 NGV 전동화 스쿨 · 회로 보드를 활용한 구동시스템 제어 실습 (21시간)</td></tr>
-    <tr><td class="h">2026.02.02 – 05</td><td>MATLAB · Simulink 기반 친환경차 파워트레인 모델링 및 성능 시뮬레이션 교육</td></tr>
-    <tr><td class="h">2023.11.29 – 2025.08.10</td><td>자동차정비산업기사 필기 강의: 전기 · 전자장치 NCS, 친환경 NCS, 섀시 정비 NCS, 엔진 정비 NCS<br>자동차정비기사 필기 강의: 전기, 섀시, 자동차 엔진(기관), 일반기계공학, 열역학</td></tr>
-  </table>
-  <div class="foot" style="margin-top:auto"><span>조설우 · Portfolio</span><span>03 / 11</span></div>
-</section>
-
-<!-- 04 P1 CASE A -->
-<section class="page">
-  <header class="rhead">
+<section class="sec wrap" id="projects">
+  <h2 class="st"><span class="sec-k">02</span>프로젝트</h2>
+  <div class="chips"><a class="chip" href="#p1a"><b>P1 · A</b> MOSFET 파손 원인 추적</a><a class="chip" href="#p1b"><b>P1 · B</b> CM 노이즈 구조적 저감</a><a class="chip" href="#p2a"><b>P2 · 01</b> 인버터 · PMSM 제어 실습</a><a class="chip" href="#p2b"><b>P2 · 02</b> 친환경차 파워트레인 모델링</a><a class="chip" href="#p3"><b>P3</b> 차세대 장독대</a><a class="chip" href="#p4"><b>P4</b> GuardTalk</a></div>
+  <article class="proj" id="p1a">
+<header class="rhead">
     <div class="rno">DIAGNOSTIC REPORT <b>P1</b> · CASE A</div>
     <div class="rmeta">Ansys Simulation Challenge 2025<br>2025.05 – 2025.07 · 3인 팀</div>
   </header>
@@ -187,12 +132,9 @@
     <div class="tag">→<b>직무 연결</b></div>
     <p>고장 난 부품을 바로 바꾸기보다 <b>설계값과 동작 조건으로 원인 후보를 먼저 좁혀 본 경험</b>은, 앞으로 차량 고장을 진단할 때 원인을 차근차근 찾아갈 수 있는 저의 강점이 될 것이라 생각합니다.</p>
   </div>
-  <div class="foot"><span>조설우 · Portfolio</span><span>04 / 11</span></div>
-</section>
-
-<!-- 05 P1 CASE B -->
-<section class="page">
-  <header class="rhead">
+</article>
+<article class="proj" id="p1b">
+<header class="rhead">
     <div class="rno">DIAGNOSTIC REPORT <b>P1</b> · CASE B</div>
     <div class="rmeta">Ansys Simulation Challenge 2025<br>2025.05 – 2025.07 · 3인 팀</div>
   </header>
@@ -264,12 +206,9 @@
     <div class="tag">→<b>직무 연결</b></div>
     <p>부품을 더하는 대신 <b>노이즈가 생기는 경로를 찾아 구조에서 해결</b>한 경험은, 문제의 근본 원인을 찾아 연구소 · 품질 부문에 정확히 피드백하는 일의 밑바탕이 될 것이라 생각합니다.</p>
   </div>
-  <div class="foot"><span>조설우 · Portfolio</span><span>05 / 11</span></div>
-</section>
-
-<!-- 06 P2 NGV -->
-<section class="page">
-  <header class="rhead">
+</article>
+<article class="proj" id="p2a">
+<header class="rhead">
     <div class="rno">LEARNING REPORT <b>P2</b> · 01</div>
     <div class="rmeta">현대 NGV 전동화 스쿨<br>2026.04.20 – 04.22 · 21시간</div>
   </header>
@@ -312,12 +251,9 @@
     <div class="tag">→<b>직무 연결</b></div>
     <p>측정 오차나 센서 오프셋 하나가 모터 제어 성능을 어떻게 바꾸는지 직접 확인했습니다. 전기차 구동계 고장을 진단할 때 <b>증상과 제어 신호를 연결해서 해석</b>하는 기초가 됩니다.</p>
   </div>
-  <div class="foot"><span>조설우 · Portfolio</span><span>06 / 11</span></div>
-</section>
-
-<!-- 07 P2 POWERTRAIN -->
-<section class="page">
-  <header class="rhead">
+</article>
+<article class="proj" id="p2b">
+<header class="rhead">
     <div class="rno">LEARNING REPORT <b>P2</b> · 02</div>
     <div class="rmeta">전북대학교 교육 · MATLAB / Simulink<br>2026.02.02 – 02.05 · 개인 수강</div>
   </header>
@@ -364,12 +300,9 @@
     <div class="tag">→<b>직무 연결</b></div>
     <p>차종별 동력 분배와 회생제동 로직을 직접 만들어 보며, 친환경차에서 <b>증상이 어느 부품 · 어느 제어 단계에서 나올 수 있는지</b>를 구조적으로 이해했습니다.</p>
   </div>
-  <div class="foot"><span>조설우 · Portfolio</span><span>07 / 11</span></div>
-</section>
-
-<!-- 08 P3 장독대 -->
-<section class="page">
-  <header class="rhead">
+</article>
+<article class="proj" id="p3">
+<header class="rhead">
     <div class="rno">PROJECT REPORT <b>P3</b></div>
     <div class="rmeta">캡스톤디자인 2 · IT응용시스템공학과<br>2025.09 – 2025.12 · 5인 팀</div>
   </header>
@@ -407,12 +340,9 @@
     <div class="tag">→<b>직무 연결</b></div>
     <p>센서 값이 이상할 때 소프트웨어만 의심하지 않고 <b>전원 · 배선 · 신호 노이즈를 하나씩 나눠 확인</b>한 과정은, 차량 전장 고장을 진단하는 순서와 같습니다.</p>
   </div>
-  <div class="foot"><span>조설우 · Portfolio</span><span>08 / 11</span></div>
-</section>
-
-<!-- 09 P4 GuardTalk -->
-<section class="page">
-  <header class="rhead">
+</article>
+<article class="proj" id="p4">
+<header class="rhead">
     <div class="rno">PROJECT REPORT <b>P4</b></div>
     <div class="rmeta">캡스톤디자인 1 · IAB융합전공<br>2025.03 – 2025.12 · 4인 팀 · 팀장</div>
   </header>
@@ -463,13 +393,32 @@
     <div class="tag">→<b>직무 연결</b></div>
     <p>팀장으로서 하드웨어와 AI 모델을 한 시스템으로 묶고, 오탐의 원인을 <b>모델 구조의 한계로 설명하고 개선 방향을 제시</b>했습니다. 원인을 설명할 수 있어야 고객과 협력사에도 정확히 전달할 수 있습니다.</p>
   </div>
-  <div class="foot"><span>조설우 · Portfolio</span><span>09 / 11</span></div>
+</article>
 </section>
 
-<!-- 10 EXPERIENCE -->
-<section class="page">
-  <header class="rhead"><div class="rno">03 <b>EXPERIENCE</b></div><div class="rmeta">조설우 · Portfolio</div></header>
-  <h1>Experience</h1>
+<section class="sec wrap" id="skills">
+  <h2 class="st"><span class="sec-k">03</span>기술</h2>
+  <p class="lead">실제 프로젝트에서 사용한 도구만 적었습니다.</p>
+  <div class="scroll"><table class="tb" style="margin-top:5mm">
+    <tr><th style="width:24%">분야</th><th>도구 · 역량</th><th style="width:26%">사용한 곳</th></tr>
+    <tr><td class="h">측정 · 실험</td><td>오실로스코프, LISN, 열화상 카메라, 함수발생기, DC 전원공급기, 납땜 · 변압기 권선</td><td>P1 플라이백, P2 NGV 실습</td></tr>
+    <tr><td class="h">전력전자 해석</td><td>Ansys PEmag, Ansys Maxwell 3D, Ansys Twin Builder, PSIM</td><td>P1 플라이백</td></tr>
+    <tr><td class="h">제어 · 차량 모델링</td><td>MATLAB · Simulink · Simscape, PMSM 벡터제어, 속도제어기(PI · IP · PI-IP)</td><td>P2 NGV 실습, 파워트레인 교육</td></tr>
+    <tr><td class="h">임베디드 · 회로</td><td>Raspberry Pi 5, ESP32, Arduino, 가스 · 바이오 센서 회로, 전원 설계</td><td>P3 장독대, P4 GuardTalk</td></tr>
+    <tr><td class="h">소프트웨어</td><td>Python, C++, ONNX Runtime, Firebase, AWS Lambda · API Gateway · DynamoDB · S3</td><td>P4 GuardTalk, MoodMate</td></tr>
+    <tr><td class="h">문서 · 데이터</td><td>MS Office (Word · Excel · PowerPoint), Excel로 학습 데이터 누적 관리</td><td>학원 보조강사</td></tr>
+  </table></div>
+  <h3>관련 학습 · 교육</h3>
+  <div class="scroll"><table class="tb" style="margin-top:1.5mm">
+    <tr><td class="h">2026.04.20 – 22</td><td>현대 NGV 전동화 스쿨 · 회로 보드를 활용한 구동시스템 제어 실습 (21시간)</td></tr>
+    <tr><td class="h">2026.02.02 – 05</td><td>MATLAB · Simulink 기반 친환경차 파워트레인 모델링 및 성능 시뮬레이션 교육</td></tr>
+    <tr><td class="h">2023.11.29 – 2025.08.10</td><td>자동차정비산업기사 필기 강의: 전기 · 전자장치 NCS, 친환경 NCS, 섀시 정비 NCS, 엔진 정비 NCS<br>자동차정비기사 필기 강의: 전기, 섀시, 자동차 엔진(기관), 일반기계공학, 열역학</td></tr>
+  </table></div>
+</section>
+
+<section class="sec wrap" id="experience">
+  <h2 class="st"><span class="sec-k">04</span>경험</h2>
+  
 
   <div class="step" style="grid-template-columns:34mm 1fr;margin-top:4mm;border-top:1.5px solid var(--ink)">
     <div class="tag">2026.01 – 현재<b>교육 보조강사</b></div>
@@ -516,30 +465,44 @@
       </div>
     </div>
   </div>
-  <div class="foot" style="margin-top:auto"><span>조설우 · Portfolio</span><span>10 / 11</span></div>
 </section>
 
-<!-- 11 CONTACT -->
-<section class="page" style="padding:22mm 20mm">
-  <div class="sec-k">04 · Contact</div>
-  <div style="margin-top:auto">
-    <div style="width:16mm;height:2.2mm;background:var(--ink)"></div>
-    <div style="font-size:24pt;font-weight:700;letter-spacing:-.02em;line-height:1.35;margin-top:6mm">보이지 않는 고장의 원인을<br>수치로 설명하는 엔지니어가 되겠습니다.</div>
-    <table class="tb" style="margin-top:12mm;font-size:10pt">
-      <tr><td class="h" style="width:34mm">이름</td><td>조설우</td></tr>
-      <tr><td class="h">이메일</td><td class="mono">whtjfdn1234@naver.com</td></tr>
-      
-      <tr><td class="h">GitHub</td><td class="mono">github.com/Seolu</td></tr>
-      <tr><td class="h">웹 포트폴리오</td><td class="mono">seolu.github.io</td></tr>
-    </table>
+<section class="sec wrap" id="education">
+  <h2 class="st"><span class="sec-k">05</span>학력 · 자격</h2>
+  <div class="grid2 two">
+    <div><div class="sec-k">Education</div><table class="tb" style="margin-top:1.5mm">
+        <tr><td class="h">2021.03 – 2027.02</td><td>전북대학교 IT응용시스템공학과 (졸업예정)<br>부전공 IAB융합전공<br>학점 3.83 / 4.5 · 전공 3.85 / 4.5</td></tr>
+      </table></div>
+    <div><div class="sec-k">Certificates · Language</div><table class="tb" style="margin-top:1.5mm">
+        <tr><td class="h">2026.06</td><td>TOEIC Speaking 150점 (IH)</td></tr>
+        <tr><td class="h">2024.11</td><td>2종보통 운전면허</td></tr>
+        <tr><td class="h">2024.05</td><td>전기기사 필기 합격</td></tr>
+      </table></div>
   </div>
-  <div style="margin-top:auto" class="foot"><span>조설우 · Portfolio</span><span>11 / 11</span></div>
 </section>
 
-</div>
+<section class="sec wrap" id="contact">
+  <h2 class="st"><span class="sec-k">06</span>연락</h2>
+  <p class="big">보이지 않는 고장의 원인을<br>수치로 설명하는 엔지니어가 되겠습니다.</p>
+  <table class="tb kv">
+    <tr><td class="h">이메일</td><td><a class="mono" href="mailto:whtjfdn1234@naver.com">whtjfdn1234@naver.com</a> <button class="copy" data-v="whtjfdn1234@naver.com">복사</button></td></tr>
+    <tr><td class="h">GitHub</td><td><a class="mono" href="https://github.com/Seolu">github.com/Seolu</a></td></tr>
+    <tr><td class="h">PDF</td><td><a href="portfolio.pdf" download>포트폴리오 PDF 다운로드</a></td></tr>
+  </table>
+</section>
+</main>
+<footer class="ft wrap"><span>© 조설우</span><span>최종 수정 2026.11.30</span></footer>
 <script>
-(function(){function fit(){var w=document.documentElement.clientWidth,pw=794+24,z=Math.min(1,w/pw);document.querySelectorAll('.page').forEach(function(p){p.style.zoom=z<1?z:''});}
-window.addEventListener('resize',fit);fit();})();
+document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){
+  try{navigator.clipboard.writeText(b.dataset.v).then(function(){b.textContent='복사됨';setTimeout(function(){b.textContent='복사'},1500)})}catch(e){}
+})});
+var links=[].slice.call(document.querySelectorAll('.menu a'));
+var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+function spy(){var y=window.scrollY+120,cur=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});links.forEach(function(a,i){a.classList.toggle('on',i===cur)})}
+window.addEventListener('scroll',spy,{passive:true});spy();
+var lb=document.createElement('div');lb.className='lb';lb.innerHTML='<img alt="">';document.body.appendChild(lb);
+document.querySelectorAll('.proj figure img').forEach(function(im){im.addEventListener('click',function(){lb.firstChild.src=im.src;lb.classList.add('open')})});
+lb.addEventListener('click',function(){lb.classList.remove('open')});
 </script>
 </body>
 </html>
