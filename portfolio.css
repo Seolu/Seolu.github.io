@@ -1,7 +1,7 @@
-@font-face{font-family:"Wanted Sans";src:url("fonts/WantedSans-Regular.woff2") format("woff2");font-weight:400}
-@font-face{font-family:"Wanted Sans";src:url("fonts/WantedSans-Medium.woff2") format("woff2");font-weight:500}
-@font-face{font-family:"Wanted Sans";src:url("fonts/WantedSans-SemiBold.woff2") format("woff2");font-weight:600}
-@font-face{font-family:"Wanted Sans";src:url("fonts/WantedSans-Bold.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"Pretendard";src:url("fonts/Pretendard-Regular.woff2") format("woff2");font-weight:400}
+@font-face{font-family:"Pretendard";src:url("fonts/Pretendard-Medium.woff2") format("woff2");font-weight:500}
+@font-face{font-family:"Pretendard";src:url("fonts/Pretendard-SemiBold.woff2") format("woff2");font-weight:600}
+@font-face{font-family:"Pretendard";src:url("fonts/Pretendard-Bold.woff2") format("woff2");font-weight:700}
 @font-face{font-family:"Plex Mono";src:url("fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");font-weight:400}
 @font-face{font-family:"Plex Mono";src:url("fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");font-weight:500}
 :root{
@@ -11,15 +11,15 @@
 @page{size:A4;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:#D9DCE1}
-body{font-family:"Wanted Sans",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+body{font-family:"Pretendard",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
 .page{width:210mm;height:297mm;margin:0 auto;background:var(--paper);padding:14mm 15mm 12mm;position:relative;display:flex;flex-direction:column;overflow:hidden}
-.mono{font-family:"Plex Mono","Wanted Sans",monospace}
+.mono{font-family:"Plex Mono","Pretendard",monospace}
 
 /* report header */
 .rhead{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid var(--ink);padding-bottom:3mm}
-.rno{font-family:"Plex Mono","Wanted Sans";font-size:8pt;letter-spacing:.12em;color:var(--mute)}
+.rno{font-family:"Plex Mono","Pretendard";font-size:8pt;letter-spacing:.12em;color:var(--mute)}
 .rno b{color:var(--ink);font-weight:500}
-.rmeta{font-family:"Plex Mono","Wanted Sans";font-size:7.5pt;color:var(--ink2);text-align:right;line-height:1.5}
+.rmeta{font-family:"Plex Mono","Pretendard";font-size:7.5pt;color:var(--ink2);text-align:right;line-height:1.5}
 h1{font-size:19pt;font-weight:700;letter-spacing:-.02em;line-height:1.25;margin-top:5mm}
 .lead{font-size:9.5pt;color:var(--ink2);line-height:1.6;margin-top:2mm;max-width:160mm}
 
@@ -27,31 +27,31 @@ h1{font-size:19pt;font-weight:700;letter-spacing:-.02em;line-height:1.25;margin-
 .spec{display:grid;grid-template-columns:1.1fr 1.2fr 1.5fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:4mm}
 .spec>div{padding:3mm 3.5mm;border-right:1px solid var(--line)}
 .spec>div:last-child{border-right:0}
-.k{font-family:"Plex Mono","Wanted Sans";font-size:6.8pt;letter-spacing:.12em;color:var(--mute);text-transform:uppercase;margin-bottom:1.2mm}
+.k{font-family:"Plex Mono","Pretendard";font-size:6.8pt;letter-spacing:.12em;color:var(--mute);text-transform:uppercase;margin-bottom:1.2mm}
 .v{font-size:8.6pt;line-height:1.5;color:var(--ink)}
 
 /* steps */
 .steps{margin-top:3mm;display:flex;flex-direction:column}
 .step{display:grid;grid-template-columns:22mm 1fr;gap:0 5mm;padding:2.6mm 0;border-bottom:1px solid var(--line)}
 .step:last-child{border-bottom:0}
-.tag{font-family:"Plex Mono","Wanted Sans";font-size:7pt;letter-spacing:.1em;color:var(--mute);padding-top:.6mm}
-.tag b{display:block;font-family:"Wanted Sans";font-size:10.5pt;letter-spacing:0;color:var(--ink);font-weight:700;margin-top:.6mm}
+.tag{font-family:"Plex Mono","Pretendard";font-size:7pt;letter-spacing:.1em;color:var(--mute);padding-top:.6mm}
+.tag b{display:block;font-family:"Pretendard";font-size:10.5pt;letter-spacing:0;color:var(--ink);font-weight:700;margin-top:.6mm}
 .step.hot .tag b{color:var(--amber)}
 .body p{font-size:9pt;line-height:1.62;color:var(--ink)}
 .body p+p{margin-top:1.4mm}
-.num{font-family:"Plex Mono","Wanted Sans";font-weight:500}
+.num{font-family:"Plex Mono","Pretendard";font-weight:500}
 
 /* equation row */
 .eq{display:flex;align-items:stretch;gap:2mm;margin-top:2.4mm}
 .cell{border:1px solid var(--line);padding:2mm 3mm;min-width:22mm}
-.cell .n{font-family:"Plex Mono","Wanted Sans";font-size:13pt;font-weight:500;line-height:1.1}
+.cell .n{font-family:"Plex Mono","Pretendard";font-size:13pt;font-weight:500;line-height:1.1}
 .cell .u{font-size:7pt;color:var(--mute);margin-top:.8mm}
-.op{align-self:center;font-family:"Plex Mono","Wanted Sans";font-size:11pt;color:var(--mute)}
+.op{align-self:center;font-family:"Plex Mono","Pretendard";font-size:11pt;color:var(--mute)}
 .cell.res{border-color:var(--ink);background:var(--tint)}
 .cell.warn{border-color:var(--amber);background:var(--amber-tint)}
 .cell.warn .n{color:#9A6213}
 
-.flag{display:inline-block;font-family:"Plex Mono","Wanted Sans";font-size:6.8pt;letter-spacing:.08em;border:1px solid var(--amber);color:#9A6213;padding:.4mm 1.6mm;margin-left:1.5mm;vertical-align:1px}
+.flag{display:inline-block;font-family:"Plex Mono","Pretendard";font-size:6.8pt;letter-spacing:.08em;border:1px solid var(--amber);color:#9A6213;padding:.4mm 1.6mm;margin-left:1.5mm;vertical-align:1px}
 
 /* figures */
 .figs{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:2mm}
@@ -70,7 +70,7 @@ figcaption .num.a{color:#9A6213}
 .take p{font-size:9pt;line-height:1.6}
 .take p b{color:#F2C077;font-weight:600}
 
-.foot{display:flex;justify-content:space-between;font-family:"Plex Mono","Wanted Sans";font-size:7pt;color:var(--mute);margin-top:4mm}
+.foot{display:flex;justify-content:space-between;font-family:"Plex Mono","Pretendard";font-size:7pt;color:var(--mute);margin-top:4mm}
 
 /* ---------- shared additions ---------- */
 .page{break-after:page;page-break-after:always}
@@ -78,22 +78,22 @@ figcaption .num.a{color:#9A6213}
 .fig img{width:100%;display:block;border:1px solid var(--line);object-fit:cover}
 h2{font-size:15pt;font-weight:700;letter-spacing:-.02em;margin-top:4mm}
 h3{font-size:10pt;font-weight:700;margin:4mm 0 1.6mm}
-.sec-k{font-family:"Plex Mono","Wanted Sans";font-size:7pt;letter-spacing:.14em;color:var(--mute);text-transform:uppercase}
+.sec-k{font-family:"Plex Mono","Pretendard";font-size:7pt;letter-spacing:.14em;color:var(--mute);text-transform:uppercase}
 p.t{font-size:9pt;line-height:1.65}
 ul.b{list-style:none;font-size:8.8pt;line-height:1.6}
 ul.b li{padding-left:3.2mm;position:relative}
 ul.b li::before{content:"";position:absolute;left:0;top:2.4mm;width:1.4mm;height:1px;background:var(--ink2)}
 table.tb{width:100%;border-collapse:collapse;font-size:8.4pt;line-height:1.5}
-table.tb th{text-align:left;font-family:"Plex Mono","Wanted Sans";font-size:6.8pt;letter-spacing:.1em;color:var(--mute);font-weight:400;text-transform:uppercase;border-bottom:1.5px solid var(--ink);padding:1.6mm 2mm}
+table.tb th{text-align:left;font-family:"Plex Mono","Pretendard";font-size:6.8pt;letter-spacing:.1em;color:var(--mute);font-weight:400;text-transform:uppercase;border-bottom:1.5px solid var(--ink);padding:1.6mm 2mm}
 table.tb td{border-bottom:1px solid var(--line);padding:2mm;vertical-align:top}
 table.tb td.h{font-weight:600;white-space:nowrap}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
 .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm}
 .card{border:1px solid var(--line);padding:3.5mm}
 .card.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
-.kpi .n{font-family:"Plex Mono","Wanted Sans";font-size:20pt;font-weight:500;line-height:1}
+.kpi .n{font-family:"Plex Mono","Pretendard";font-size:20pt;font-weight:500;line-height:1}
 .kpi .u{font-size:7.6pt;color:var(--ink2);margin-top:1.4mm;line-height:1.45}
 .kpi.a .n{color:#9A6213}
 .pill{display:inline-block;font-size:7.2pt;border:1px solid var(--line);padding:.3mm 1.8mm;margin:0 1mm 1mm 0;color:var(--ink2)}
-svg text{font-family:"Wanted Sans",sans-serif}
+svg text{font-family:"Pretendard",sans-serif}
 .note{font-size:7pt;color:var(--mute);line-height:1.5}
