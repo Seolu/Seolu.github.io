@@ -396,16 +396,18 @@
 
 <section class="sec wrap" id="skills">
   <h2 class="st"><span class="sec-k">03</span>기술</h2>
-  <p class="lead">실제 프로젝트에서 사용한 도구만 적었습니다.</p>
-  <div class="scroll"><table class="tb" style="margin-top:5mm">
-    <tr><th style="width:24%">분야</th><th>도구 · 역량</th><th style="width:26%">사용한 곳</th></tr>
-    <tr><td class="h">측정 · 실험</td><td>오실로스코프, LISN, 열화상 카메라, 함수발생기, DC 전원공급기, 납땜 · 변압기 권선</td><td>P1 플라이백, P2 NGV 실습</td></tr>
-    <tr><td class="h">전력전자 해석</td><td>Ansys PEmag, Ansys Maxwell 3D, Ansys Twin Builder, PSIM</td><td>P1 플라이백</td></tr>
-    <tr><td class="h">제어 · 차량 모델링</td><td>MATLAB · Simulink · Simscape, PMSM 벡터제어, 속도제어기(PI · IP · PI-IP)</td><td>P2 NGV 실습, 파워트레인 교육</td></tr>
-    <tr><td class="h">임베디드 · 회로</td><td>Raspberry Pi 5, ESP32, Arduino, 가스 · 바이오 센서 회로, 전원 설계</td><td>P3 장독대, P4 GuardTalk</td></tr>
-    <tr><td class="h">소프트웨어</td><td>Python, C++, ONNX Runtime, Firebase, AWS Lambda · API Gateway · DynamoDB · S3</td><td>P4 GuardTalk, MoodMate</td></tr>
-    <tr><td class="h">문서 · 데이터</td><td>MS Office (Word · Excel · PowerPoint), Excel로 학습 데이터 누적 관리</td><td>학원 보조강사</td></tr>
-  </table></div>
+  <style>
+.skl{margin-top:3mm}
+.skl-key{display:flex;justify-content:flex-end;gap:4mm;font-size:7.6pt;color:var(--ink2);padding-bottom:1.6mm;border-bottom:1.5px solid var(--ink)}
+.skl-key span,.it{display:inline-flex;align-items:center;gap:1.4mm}
+.skr{display:grid;grid-template-columns:32mm 1fr;gap:0 4mm;padding:2.3mm 0;border-bottom:1px solid var(--line);align-items:baseline}
+.skc{font-weight:700;font-size:8.8pt}
+.ski{display:flex;flex-wrap:wrap;gap:1.4mm 4.5mm;font-size:8.6pt;line-height:1.45}
+.lv{display:inline-block;width:2.5mm;height:2.5mm;border-radius:50%;border:1.2px solid var(--amber);flex:none;position:relative;top:.1mm}
+.lv.l3{background:var(--amber)}
+.lv.l2{background:linear-gradient(90deg,var(--amber) 50%,transparent 50%)}
+@media screen and (max-width:760px){.skr{grid-template-columns:1fr;gap:1.5mm 0}}
+</style><div class="skl"><div class="skl-key"><span><i class="lv l3"></i>주력</span><span><i class="lv l2"></i>사용</span><span><i class="lv l1"></i>경험</span></div><div class="skr"><div class="skc">측정 · 실험</div><div class="ski"><span class="it"><i class="lv l3"></i>오실로스코프</span><span class="it"><i class="lv l3"></i>함수발생기</span><span class="it"><i class="lv l3"></i>DC 전원공급기</span><span class="it"><i class="lv l3"></i>납땜 · 변압기 권선</span><span class="it"><i class="lv l2"></i>LISN</span><span class="it"><i class="lv l1"></i>열화상 카메라</span></div></div><div class="skr"><div class="skc">전력전자 해석</div><div class="ski"><span class="it"><i class="lv l2"></i>PSIM</span><span class="it"><i class="lv l1"></i>Ansys PEmag</span><span class="it"><i class="lv l1"></i>Ansys Maxwell 3D</span><span class="it"><i class="lv l1"></i>Ansys Twin Builder</span></div></div><div class="skr"><div class="skc">제어 · 차량 모델링</div><div class="ski"><span class="it"><i class="lv l3"></i>MATLAB · Simulink</span><span class="it"><i class="lv l1"></i>Simscape</span><span class="it"><i class="lv l1"></i>PMSM 벡터제어</span><span class="it"><i class="lv l1"></i>속도제어기 (PI · IP · PI-IP)</span></div></div><div class="skr"><div class="skc">임베디드 · 회로</div><div class="ski"><span class="it"><i class="lv l3"></i>센서 회로 · 전원 설계</span><span class="it"><i class="lv l2"></i>ESP32</span><span class="it"><i class="lv l2"></i>Arduino</span><span class="it"><i class="lv l2"></i>Raspberry Pi 5</span></div></div><div class="skr"><div class="skc">언어</div><div class="ski"><span class="it"><i class="lv l3"></i>Python</span><span class="it"><i class="lv l2"></i>C++</span></div></div><div class="skr"><div class="skc">딥러닝 · 온디바이스</div><div class="ski"><span class="it"><i class="lv l2"></i>PyTorch</span><span class="it"><i class="lv l2"></i>온디바이스 추론 (Raspberry Pi 5 · MobileNetV2)</span><span class="it"><i class="lv l2"></i>Faster-Whisper 음성인식</span><span class="it"><i class="lv l1"></i>TensorFlow</span><span class="it"><i class="lv l1"></i>ONNX Runtime</span><span class="it"><i class="lv l1"></i>양자화 모델 적용 (int8 · PTQ)</span></div></div><div class="skr"><div class="skc">AI 에이전트 · LLM</div><div class="ski"><span class="it"><i class="lv l2"></i>LLM API 활용</span><span class="it"><i class="lv l2"></i>AI 코딩 에이전트 (Claude Code · Codex)</span></div></div><div class="skr"><div class="skc">인프라 · 도구</div><div class="ski"><span class="it"><i class="lv l2"></i>Docker · Linux · Git (GitHub)</span><span class="it"><i class="lv l2"></i>VS Code</span><span class="it"><i class="lv l2"></i>Firebase</span><span class="it"><i class="lv l1"></i>온프레미스 배포 (Docker)</span><span class="it"><i class="lv l1"></i>AWS (EC2 · Lambda · API Gateway · S3 · DynamoDB)</span></div></div><div class="skr"><div class="skc">문서</div><div class="ski"><span class="it"><i class="lv l3"></i>Word</span><span class="it"><i class="lv l3"></i>PowerPoint</span><span class="it"><i class="lv l2"></i>Excel</span></div></div></div>
   <h3>관련 학습 · 교육</h3>
   <div class="scroll"><table class="tb" style="margin-top:1.5mm">
     <tr><td class="h">2026.04.20 – 22</td><td>현대 NGV 전동화 스쿨 · 회로 보드를 활용한 구동시스템 제어 실습 (21시간)</td></tr>
@@ -495,8 +497,9 @@ document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click
 })});
 var links=[].slice.call(document.querySelectorAll('.menu a'));
 var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
-function spy(){var y=window.scrollY+120,cur=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});links.forEach(function(a,i){a.classList.toggle('on',i===cur)})}
-window.addEventListener('scroll',spy,{passive:true});spy();
+function spy(){var cur=-1;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<=window.innerHeight*0.4)cur=i});if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)cur=secs.length-1;links.forEach(function(a,i){a.classList.toggle('on',i===cur)})}
+var lock=0;links.forEach(function(a){a.addEventListener('click',function(){lock=Date.now();links.forEach(function(b){b.classList.toggle('on',b===a)})})});
+window.addEventListener('scroll',function(){if(Date.now()-lock>1200)spy()},{passive:true});spy();
 var lb=document.createElement('div');lb.className='lb';lb.innerHTML='<img alt="">';document.body.appendChild(lb);
 document.querySelectorAll('.proj figure img').forEach(function(im){im.addEventListener('click',function(){lb.firstChild.src=im.src;lb.classList.add('open')})});
 lb.addEventListener('click',function(){lb.classList.remove('open')});
