@@ -43,7 +43,7 @@ a{color:inherit}
 /* project chips + articles */
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
 .chip{border:1px solid var(--line);padding:7px 12px;font-size:13.5px;text-decoration:none;color:var(--ink2);transition:border-color .15s,color .15s}
-.chip b{color:var(--ink);font-family:"Plex Mono","Pretendard";font-weight:500;margin-right:4px}
+.chip b{color:var(--ink);font-family:"Plex Mono","IBM Plex Sans KR","Pretendard";font-weight:500;margin-right:4px}
 .chip:hover{border-color:var(--amber);color:var(--ink)}
 .proj{margin-top:40px;padding:32px;border:1px solid var(--line);background:#fff;display:flex;flex-direction:column}
 .proj h1{font-size:24px}
