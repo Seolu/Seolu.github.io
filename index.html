@@ -409,7 +409,7 @@
 .sg li{font-size:8.6pt;line-height:1.45;color:var(--ink2)}
 .lv{display:inline-block;width:2.5mm;height:2.5mm;border-radius:50%;border:1.2px solid var(--amber);flex:none;position:relative;top:.2mm}
 .lv.l3{background:var(--amber)}
-.lv.l2{background:linear-gradient(90deg,var(--amber) 50%,transparent 50%)}
+.lv.l2::before{content:"";position:absolute;left:0;top:0;width:50%;height:100%;background:var(--amber);border-radius:999px 0 0 999px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 @media screen and (max-width:900px){.sgs{grid-template-columns:repeat(2,1fr)}}
 @media screen and (max-width:560px){.sgs{grid-template-columns:1fr}}
