@@ -241,7 +241,7 @@
     </g>
   </svg>
 
-  <h3 style="margin-top:3mm">과변조 실습 · 2,200 → 3,000rpm, 과변조 게인 1 / 10에서 측정한 XY 전압 궤적</h3>
+  <h3 style="margin-top:3mm">과변조 실습 · 2,200 → 3,000rpm, 과변조 게인 1과 10에서 측정한 XY 전압 궤적</h3>
   <div class="figs" style="grid-template-columns:repeat(4,1fr);gap:2.5mm">
     <figure class="fig"><img src="img/ngv_setup.jpg" style="height:auto;aspect-ratio:4/3;object-fit:cover" alt="인버터 제어보드와 모터 실습 장비"><figcaption><span>실습 장비 · 인버터 제어보드</span></figcaption></figure>
     <figure class="fig"><img src="img/ngv_xy_circle.jpg" style="height:auto;aspect-ratio:4/3;object-fit:cover" alt="XY 모드 전압 궤적 원형"><figcaption><span>2,200rpm · 선형 변조 (원)</span></figcaption></figure>
@@ -304,6 +304,20 @@
     <tr><td class="h">수소전기차</td><td>연료전지 스택을 고효율 구간에서 운전, 저부하 시 배터리 충전 · 고부하 시 배터리 보조</td></tr>
     <tr><td class="h">수치 안정화</td><td>클러치 속도차 특이점을 tanh 함수로, 속도 0의 나누기 오류를 eps로 방지</td></tr>
   </table>
+
+  <h3 style="margin-top:5mm">직접 구성한 Simulink 모델 · 수소전기차 (1단)</h3>
+  <div class="grid2" style="grid-template-columns:1.5fr 1fr;gap:20px;align-items:start;margin-top:8px">
+    <figure class="fig"><img src="img/ev_fc_model.jpg" style="height:auto;aspect-ratio:3300/1982;object-fit:contain;background:#fff;padding:1mm;box-sizing:border-box" alt="수소전기차 Simulink 모델 전체 화면"><figcaption><span>EV_single_FC 모델 전체 화면</span></figcaption></figure>
+    <div>
+      <ul class="b" style="font-size:8.4pt;line-height:1.6;color:var(--ink2)">
+        <li>운전자 모델: 목표 속도와 차속 차이를 PID로 APS · BPS 지령 변환</li>
+        <li>주행 저항: 공기 · 구름 저항, 회생제동 제어 블록</li>
+        <li>연료전지 · 배터리: FC 출력 · 수소 소모량, OCV · SOC 계산, SOC 기준 충전 제어</li>
+        <li>구동 · 차량: 모터 효율 맵, 기어비, 차속 · 주행거리 · 가속도 출력</li>
+      </ul>
+      <p class="note" style="margin-top:2mm">교육 과정에서 구성 방법을 배우고 따라 직접 만든 모델입니다.</p>
+    </div>
+  </div>
   <div class="take">
     <div class="tag">→<b>직무 연결</b></div>
     <p>차종별 동력 분배와 회생제동 로직을 직접 만들어 보며, 친환경차에서 <b>증상이 어느 부품 · 어느 제어 단계에서 나올 수 있는지</b>를 구조적으로 이해했습니다.</p>
