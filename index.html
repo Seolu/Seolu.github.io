@@ -11,6 +11,7 @@
 <meta property="og:image" content="https://seolu.github.io/img/profile.jpg">
 <link rel="stylesheet" href="portfolio.css">
 <link rel="stylesheet" href="site.css">
+<script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -20,6 +21,7 @@
     <div class="menu">
       <a href="#strengths">역량</a><a href="#projects">프로젝트</a><a href="#skills">기술</a><a href="#experience">경험</a><a href="#education">학력 · 자격</a><a href="#contact">연락</a>
     </div>
+    <button class="theme" id="theme" type="button" aria-pressed="false" title="다크 · 라이트 모드 전환">화면</button>
     <a class="pdf" href="portfolio_seolu.pdf" download="portfolio_seolu.pdf">PDF</a>
   </div>
 </nav>
@@ -507,6 +509,10 @@ window.addEventListener('scroll',function(){if(Date.now()-lock>1200)spy()},{pass
 var lb=document.createElement('div');lb.className='lb';lb.innerHTML='<img alt="">';document.body.appendChild(lb);
 document.querySelectorAll('.proj figure img').forEach(function(im){im.addEventListener('click',function(){lb.firstChild.src=im.src;lb.classList.add('open')})});
 lb.addEventListener('click',function(){lb.classList.remove('open')});
+var tb=document.getElementById('theme');
+function setT(d){if(d)document.documentElement.setAttribute('data-theme','dark');else document.documentElement.removeAttribute('data-theme');tb.setAttribute('aria-pressed',d?'true':'false');tb.textContent=d?'화면 · 다크':'화면 · 라이트'}
+setT(document.documentElement.getAttribute('data-theme')==='dark');
+tb.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')!=='dark';setT(d);try{localStorage.setItem('theme',d?'dark':'light')}catch(e){}});
 </script>
 </body>
 </html>
