@@ -3,7 +3,7 @@
 현대자동차 서비스엔지니어 지원 포트폴리오입니다.
 
 **🔗 웹 포트폴리오: https://seolu.github.io**  
-**📄 PDF 다운로드: [portfolio.pdf](portfolio.pdf)**
+**📄 PDF 다운로드: [portfolio_seolu.pdf](portfolio_seolu.pdf)**
 
 <p>
   <a href="https://seolu.github.io"><img src="docs/preview_p1.jpg" width="49%" alt="포트폴리오 표지"></a>
