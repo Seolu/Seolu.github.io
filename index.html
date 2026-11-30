@@ -21,7 +21,7 @@
     <div class="menu">
       <a href="#strengths">역량</a><a href="#projects">프로젝트</a><a href="#skills">기술</a><a href="#experience">경험</a><a href="#education">학력 · 자격</a><a href="#contact">연락</a>
     </div>
-    <button class="theme" id="theme" type="button" aria-pressed="false" title="다크 · 라이트 모드 전환">화면</button>
+    <button class="theme" id="theme" type="button" aria-pressed="false" aria-label="화면 모드 전환 (다크 · 라이트)"><span class="tl">화면</span><span class="sw"><span class="knob"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="#D9932B" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="4.2" fill="#F2C077"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="#5B6FD6"/></svg></span></span></button>
     <a class="pdf" href="portfolio_seolu.pdf" download="portfolio_seolu.pdf">PDF</a>
   </div>
 </nav>
@@ -510,7 +510,7 @@ var lb=document.createElement('div');lb.className='lb';lb.innerHTML='<img alt=""
 document.querySelectorAll('.proj figure img').forEach(function(im){im.addEventListener('click',function(){lb.firstChild.src=im.src;lb.classList.add('open')})});
 lb.addEventListener('click',function(){lb.classList.remove('open')});
 var tb=document.getElementById('theme');
-function setT(d){if(d)document.documentElement.setAttribute('data-theme','dark');else document.documentElement.removeAttribute('data-theme');tb.setAttribute('aria-pressed',d?'true':'false');tb.textContent=d?'화면 · 다크':'화면 · 라이트'}
+function setT(d){if(d)document.documentElement.setAttribute('data-theme','dark');else document.documentElement.removeAttribute('data-theme');tb.setAttribute('aria-pressed',d?'true':'false')}
 setT(document.documentElement.getAttribute('data-theme')==='dark');
 tb.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')!=='dark';setT(d);try{localStorage.setItem('theme',d?'dark':'light')}catch(e){}});
 </script>
