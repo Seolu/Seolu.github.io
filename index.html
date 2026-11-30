@@ -63,6 +63,7 @@
 
 <section class="sec wrap" id="projects">
   <h2 class="st"><span class="sec-k">02</span>프로젝트</h2>
+  <p class="zoom-note"><span class="zi" aria-hidden="true">⤢</span>프로젝트 사진과 캡처 화면은 누르면 크게 볼 수 있습니다. 확대 화면에서 새 탭으로 이미지만 따로 열 수도 있습니다.</p>
   <div class="chips"><a class="chip" href="#p1a"><b>P1 · A</b> MOSFET 파손 원인 추적</a><a class="chip" href="#p1b"><b>P1 · B</b> CM 노이즈 구조적 저감</a><a class="chip" href="#p2a"><b>P2 · 01</b> 인버터 · PMSM 제어 실습</a><a class="chip" href="#p2b"><b>P2 · 02</b> 친환경차 파워트레인 모델링</a><a class="chip" href="#p3"><b>P3</b> 차세대 장독대</a><a class="chip" href="#p4"><b>P4</b> GuardTalk</a></div>
   <article class="proj" id="p1a">
 <header class="rhead">
@@ -528,9 +529,18 @@ var secs=links.map(function(a){return document.querySelector(a.getAttribute('hre
 function spy(){var cur=-1;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<=window.innerHeight*0.4)cur=i});if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)cur=secs.length-1;links.forEach(function(a,i){a.classList.toggle('on',i===cur)})}
 var lock=0;links.forEach(function(a){a.addEventListener('click',function(){lock=Date.now();links.forEach(function(b){b.classList.toggle('on',b===a)})})});
 window.addEventListener('scroll',function(){if(Date.now()-lock>1200)spy()},{passive:true});spy();
-var lb=document.createElement('div');lb.className='lb';lb.innerHTML='<img alt="">';document.body.appendChild(lb);
-document.querySelectorAll('.proj figure img').forEach(function(im){im.addEventListener('click',function(){lb.firstChild.src=im.src;lb.classList.add('open')})});
-lb.addEventListener('click',function(){lb.classList.remove('open')});
+var lb=document.createElement('div');lb.className='lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-label','이미지 크게 보기');
+lb.innerHTML='<div class="lb-in"><img alt=""><div class="lb-bar"><span class="lb-cap"></span><span class="lb-act"><a class="lb-open" target="_blank" rel="noopener">새 탭에서 이미지 열기 ↗</a><button type="button" class="lb-x">닫기 ✕</button></span></div><div class="lb-hint">바깥을 누르거나 Esc 키를 누르면 닫힙니다</div></div>';
+document.body.appendChild(lb);
+var lbImg=lb.querySelector('img'),lbCap=lb.querySelector('.lb-cap'),lbOpen=lb.querySelector('.lb-open');
+function lbClose(){lb.classList.remove('open');document.documentElement.style.overflow=''}
+document.querySelectorAll('.proj figure img').forEach(function(im){
+  im.setAttribute('tabindex','0');im.setAttribute('role','button');im.setAttribute('aria-label',(im.alt||'이미지')+' 크게 보기');
+  function show(){lbImg.src=im.src;lbImg.alt=im.alt;var c=im.closest('figure').querySelector('figcaption');lbCap.textContent=c?c.textContent.trim():im.alt;lbOpen.href=im.src;lb.classList.add('open');document.documentElement.style.overflow='hidden'}
+  im.addEventListener('click',show);im.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();show()}});
+});
+lb.addEventListener('click',function(e){if(!e.target.closest('.lb-open'))lbClose()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lbClose()});
 var tb=document.getElementById('theme');
 function setT(d){if(d)document.documentElement.setAttribute('data-theme','dark');else document.documentElement.removeAttribute('data-theme');tb.setAttribute('aria-pressed',d?'true':'false')}
 setT(document.documentElement.getAttribute('data-theme')==='dark');

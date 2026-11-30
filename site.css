@@ -68,8 +68,24 @@ a{color:inherit}
 .ft{display:flex;justify-content:space-between;color:var(--mute);font-size:12.5px;padding-top:40px;padding-bottom:40px;margin-top:40px;border-top:1px solid var(--line)}
 
 /* image lightbox */
-.lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:100;cursor:zoom-out;padding:16px}
-.lb.open{display:flex}.lb img{max-width:100%;max-height:100%}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:100;cursor:zoom-out;padding:16px}
+.lb.open{display:flex}
+.lb-in{display:flex;flex-direction:column;align-items:center;max-width:100%;max-height:100%;gap:10px}
+.lb img{max-width:100%;max-height:calc(100vh - 120px);object-fit:contain;background:#fff}
+.lb-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;width:100%;color:#E6E8EB;font-size:13px}
+.lb-act{display:flex;gap:8px}
+.lb-open,.lb-x{font:inherit;font-size:12.5px;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:5px 12px;text-decoration:none;cursor:pointer}
+.lb-open:hover,.lb-x:hover{background:rgba(255,255,255,.22)}
+.lb-hint{color:#9AA1AB;font-size:12px}
+/* zoom hints */
+.zoom-note{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink2);margin:0 0 12px}
+.zi{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--amber-tint);color:#9A6213;font-size:13px;flex:none}
+.proj figure{position:relative}
+.proj figure:has(img)::before{content:"⤢ 크게 보기";position:absolute;top:8px;right:8px;z-index:2;font-size:11.5px;color:#fff;background:rgba(28,31,36,.78);border-radius:999px;padding:3px 9px;opacity:0;transition:opacity .15s;pointer-events:none}
+.proj figure:has(img:hover)::before,.proj figure:has(img:focus-visible)::before{opacity:1}
+.proj figure img:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+@media (hover:none){.proj figure:has(img)::before{content:"⤢";opacity:.85;padding:2px 7px}}
+html[data-theme="dark"] .zi{color:#F0B562}
 
 /* responsive */
 @media (max-width:760px){
