@@ -117,15 +117,11 @@ a{color:inherit}
 .theme[aria-pressed="true"] .moon{display:block}
 @media (max-width:760px){.theme .tl{display:none}}
 
-/* dark mode: palette tokens (swap these to change the dark colour) */
-html[data-theme="dark"]{--sw:linear-gradient(135deg,#2B4C7E,#7A5BA8);--ink:#E9EDF4;--ink2:#B4BECD;--mute:#8592A6;--line:#26344B;--paper:#111B2C;--tint:#172338;--amber:#E8A64A;--amber-tint:#2A2618;
-  --bg:#0C1424;--card:rgba(17,27,44,.78);--deep:#0A111E;--nav:rgba(10,17,31,.82);--glow1:rgba(232,166,74,.13);--glow2:rgba(96,120,220,.14);--dots:rgba(255,255,255,.045);
-  --box:#152236;--boxtint:#1D2B42;--wire:#9FB0C8;--hi:#DCE3EE;color-scheme:dark;background:var(--bg)}
-html[data-theme="dark"] body{background:
-  radial-gradient(900px 520px at 8% -4%,var(--glow1),transparent 60%),
-  radial-gradient(800px 600px at 100% 18%,var(--glow2),transparent 62%),
-  radial-gradient(var(--dots) 1px,transparent 1.2px) 0 0/22px 22px,
-  var(--bg);background-attachment:fixed}
+/* dark mode (black): palette tokens (swap these to change the dark colour) */
+html[data-theme="dark"]{--sw:linear-gradient(135deg,#3A3F47,#636B78);--ink:#E6E8EB;--ink2:#B6BCC5;--mute:#8A929C;--line:#30353D;--paper:#16181C;--tint:#20242A;--amber:#E8A64A;--amber-tint:#2C2416;
+  --bg:#16181C;--card:#1B1E23;--deep:#0F1114;--nav:rgba(15,17,20,.92);
+  --box:#1F2329;--boxtint:#262A31;--wire:#A3A9B2;--hi:#E3E5E8;color-scheme:dark;background:var(--bg)}
+html[data-theme="dark"] body{background:var(--bg)}
 html[data-theme="dark"] .nav{background:var(--nav);border-bottom:1px solid rgba(255,255,255,.06)}
 html[data-theme="dark"] .proj,html[data-theme="dark"] .card.lift{background:var(--card);border-color:var(--line)}
 html[data-theme="dark"] .card.lift:hover{border-color:var(--amber);box-shadow:0 10px 28px rgba(0,0,0,.45)}
